@@ -1,0 +1,16 @@
+# Python 虚拟环境
+venv/
+
+# Python 编译缓存
+__pycache__/
+
+# 文档文件夹（你指定的）
+docs/
+
+# 可选：常用Python额外忽略（推荐加上，不影响你的需求）
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+*.log
